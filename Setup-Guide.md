@@ -6,8 +6,8 @@ Welcome to the `openencoder` setup guide. This guide will step through the proce
 * **Web**: A web UI for monitoring and managing encode jobs. Optional, but recommended for this setup guide.
 
 It also has 2 storage components:
-* **PostgreSQL **- Relational database system.
-* **Redis **- Key/value database used as a message broker for the worker.
+* **PostgreSQL**- Relational database system.
+* **Redis**- Key/value database used as a message broker for the worker.
 
 ## Development Setup
 #### Requirements
