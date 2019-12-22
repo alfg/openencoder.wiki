@@ -16,7 +16,7 @@ See: [Quick Setup Guide [for development]](https://github.com/alfg/openencoder/w
 
 #### If you are setting up `openencoder` to use in a local or production setup:
 
-See: [Docker Setup Guide [for production]](https://github.com/alfg/openencoder/wiki/Quick-Docker-Setup-Guide-%5Bfor-production%5D)
+See: [Docker Setup Guide [for production]](https://github.com/alfg/openencoder/wiki/Docker-Setup-Guide-%5Bfor-production%5D)
 
 #### Creating Presets
 See: https://github.com/alfg/openencoder/wiki/Creating-Presets
