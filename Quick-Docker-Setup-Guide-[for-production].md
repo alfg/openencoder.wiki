@@ -69,6 +69,26 @@ In order to run encode jobs, you will need your S3 credentials, region and bucke
 1) Go to `http://localhost:8081/dashboard/settings` in the web dashboard.
 2) Configure all necessary settings for S3.
 
+#### Start a Worker
+If you have configured a Digital Ocean API Key, then you can use the Machines API for scaling workers.
+1) Go to `http://localhost:8081/dashboard/machines`
+2) Select a `region`, `size` and `count` to spin up a worker instance.
+
+The worker instance will take about ~5 minutes to boot, provision and subscribe to the job queue.
+
+If you are NOT using the Machines API, you can still run your own worker instance via Docker:
+1) Configure environment variables:
+```
+cat > .env <<EOL
+REDIS_HOST=priv.net.ip.addr
+DATABASE_HOST=priv.net.ip.addr
+EOL
+```
+2) Run worker:
+```
+docker run -d --env-file .env --rm alfg/cloudencoder:latest worker
+```
+
 #### Run an Encode Job
 Once you have settings configured, you can now run an encode job.
 
