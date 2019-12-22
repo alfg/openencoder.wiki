@@ -27,9 +27,10 @@ In the event where JWT_KEY or KEYSEED are compromised. Reset these values.
 ---
 
 #### Protect Database Access
-
 * Set `DATABASE_USER` and `DATABASE_PASSWORD`
 * Set `CLOUDINIT_DATABASE_USER` and `CLOUDINIT_DATABASE_PASSWORD`.
+
+---
 
 #### Setup HTTPS via LetsEncrypt
 * See [docker-compose-letsencrypt.yml](https://github.com/alfg/openencoder/blob/master/docker-compose-letsencrypt.yml) for an example docker-compose setup.
