@@ -1,27 +1,14 @@
-# Open Source Cloud Encoder for FFmpeg
-> A distributed and scalable video encoding pipeline to be used as an API or web interface using your own hosted infrastructure and FFmpeg encoding presets.
+# Home
 
-⚠️ Currently a work-in-progress! Check back for updates!
+Use this wiki as a resource for setting up and configuring your instance of the `openencoder` project.
 
-* [ROADMAP](https://github.com/alfg/openencoder/projects/1)
-* [Ideas](https://github.com/alfg/openencoder/projects/2)
-
----
-
-Welcome to the `openencoder` wiki!
-
-#### If you are setting up `openencoder` for development:
-
-See: [Quick Setup Guide [for development]](https://github.com/alfg/openencoder/wiki/Quick-Setup-Guide-%5Bfor-development%5D)
-
-#### If you are setting up `openencoder` to use in a local or production setup:
-
-See: [Docker Setup Guide [for production]](https://github.com/alfg/openencoder/wiki/Docker-Setup-Guide-%5Bfor-production%5D)
-
-#### Creating Presets
-See: https://github.com/alfg/openencoder/wiki/Creating-Presets
-
-* [ffmpeg-commander](https://alfg.github.io/ffmpeg-commander/)
-
-#### Security Recommendations
-See: https://github.com/alfg/openencoder/wiki/Security
+## Quick Start
+* Setup Guides
+  * [Quick Setup Guide [for development]](https://github.com/alfg/openencoder/wiki/Quick-Setup-Guide-%5Bfor-development%5D) — Setup for development.
+  * [Docker Setup Guide [for production]](https://github.com/alfg/openencoder/wiki/Docker-Setup-Guide-%5Bfor-production%5D) — Setup for production.
+* [Creating Preset](https://github.com/alfg/openencoder/wiki/Creating-Presets) — Creating FFmpeg presets.
+* [Security](https://github.com/alfg/openencoder/wiki/Security) — Security recommendation for the `openencoder`
+* Tools
+  * [ffmpeg-commander](https://alfg.github.io/ffmpeg-commander/) — Web UI for creating FFmpeg commands.
+* [ROADMAP](https://github.com/alfg/openencoder/projects/1) — Roadmap for the `openencoder` project
+* [Ideas](https://github.com/alfg/openencoder/projects/2) — Ideas for the `openencoder` project
