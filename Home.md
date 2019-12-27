@@ -1,6 +1,4 @@
-# Home
-
-Use this wiki as a resource for setting up and configuring your instance of the `openencoder` project.
+Welcome to the `openencoder` wiki! Use this wiki as a resource for setting up and configuring your instance of the `openencoder` project.
 
 ## Quick Start
 * Setup Guides
