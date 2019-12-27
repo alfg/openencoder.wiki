@@ -8,5 +8,5 @@ Welcome to the `openencoder` wiki! Use this wiki as a resource for setting up an
 * [Security](https://github.com/alfg/openencoder/wiki/Security) — Security recommendation for the `openencoder`
 * Tools
   * [ffmpeg-commander](https://alfg.github.io/ffmpeg-commander/) — Web UI for creating FFmpeg commands.
-* [ROADMAP](https://github.com/alfg/openencoder/projects/1) — Roadmap for the `openencoder` project
+* [Roadmap](https://github.com/alfg/openencoder/projects/1) — Roadmap for the `openencoder` project
 * [Ideas](https://github.com/alfg/openencoder/projects/2) — Ideas for the `openencoder` project
