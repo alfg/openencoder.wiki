@@ -25,7 +25,7 @@ https://alfg.github.io/ffmpeg-commander/
     "bitrate": "6000k",
     "minrate": "6000k",
     "maxrate": "6000k",
-    "bufsize": "6000k"
+    "bufsize": "6000k",
     "pixel_format": "auto",
     "frame_rate": "auto",
     "speed": "auto",
