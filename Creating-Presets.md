@@ -13,23 +13,53 @@ https://alfg.github.io/ffmpeg-commander/
 
 ```json
 {
-  "container": "mp4",
+  "format": {
+    "container": "mp4",
+    "clip": false
+  },
   "video": {
     "codec": "libx264",
-    "preset": "none",
-    "hardware_acceleration_option": "off",
+    "preset": "veryfast",
     "pass": "1",
     "crf": 23,
     "bitrate": "6000k",
+    "minrate": "6000k",
+    "maxrate": "6000k",
+    "bufsize": "6000k"
     "pixel_format": "auto",
     "frame_rate": "auto",
     "speed": "auto",
     "tune": "none",
     "profile": "main",
-    "level": "none"
+    "level": "none",
+    "faststart": false,
+    "size": "source",
+    "width": "1080",
+    "height": "1920",
+    "format": "widescreen",
+    "aspect": "auto",
+    "scaling": "auto",
+    "codec_options": ""
   },
   "audio": {
-    "codec": "copy"
+    "codec": "copy",
+    "channel": "source",
+    "quality": "auto",
+    "sampleRate": "auto",
+    "volume": "100"
+  },
+  "filter": {
+    "deband": false,
+    "deshake": false,
+    "deflicker": false,
+    "dejudder": false,
+    "denoise": "none",
+    "deinterlace": "none",
+    "brightness": "0",
+    "contrast": "1",
+    "saturation": "0",
+    "gamma": "0",
+    "acontrast": "33"
   }
 }
 ```
